@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AdSmart × Prosegur Argentina — AI Hunter Partner Program</title>
+<style>
+  :root{
+    --ink:#0B0E14;
+    --ink-soft:#4A4F5C;
+    --line:#E4E4E0;
+    --bg:#FFFFFF;
+    --bg-soft:#F7F6F3;
+    --accent:#FF5A1F;
+    --navy:#100D42;
+    --serif:'Georgia','Times New Roman',serif;
+    --sans:'Helvetica Neue',Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.5;}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 32px;}
+  a{color:inherit;}
+
+  .hero{background:var(--navy);color:#fff;padding:70px 0 60px;}
+  .logo{font-family:var(--serif);font-size:26px;font-weight:700;letter-spacing:.5px;}
+  .logo span{color:var(--accent);}
+  .biz-dev{font-size:10px;letter-spacing:3px;color:#9EA0C4;margin-top:2px;text-transform:uppercase;}
+  .hero-meta{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:56px;}
+  .hero-client{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#9EA0C4;text-align:right;}
+  .hero-client b{display:block;color:#fff;font-size:13px;letter-spacing:1px;margin-bottom:4px;}
+  .hero-tag{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:14px;}
+  .hero h1{font-family:var(--serif);font-size:52px;line-height:1.05;font-weight:700;margin-bottom:20px;}
+  .hero p{max-width:560px;color:#C7C8E0;font-size:16px;}
+  .hero-loc{margin-top:28px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7A7DB0;}
+
+  section{padding:64px 0;border-bottom:1px solid var(--line);}
+  .eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:10px;font-weight:700;}
+  h2{font-family:var(--serif);font-size:30px;margin-bottom:28px;}
+  h3{font-family:var(--serif);font-size:19px;margin-bottom:8px;}
+
+  .plat-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;}
+  .plat-eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;}
+  .plat-grid p{font-size:13.5px;color:var(--ink-soft);}
+
+  .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+  .price-card{border:1px solid var(--line);padding:32px;position:relative;}
+  .price-card.reco{border-color:var(--ink);}
+  .badge{position:absolute;top:-11px;left:32px;background:var(--accent);color:#fff;font-size:10px;letter-spacing:2px;padding:4px 10px;text-transform:uppercase;font-weight:700;}
+  .plan-name{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-soft);margin-bottom:14px;}
+  .price{font-size:40px;font-weight:700;font-family:var(--serif);}
+  .price-sub{font-size:12px;color:var(--ink-soft);margin-bottom:20px;}
+  .price-card ul{list-style:none;font-size:13.5px;color:var(--ink-soft);}
+  .price-card li{padding:6px 0;border-top:1px solid var(--line);}
+  .price-card li:first-child{border-top:none;}
+  .price-note{margin-top:20px;font-size:12.5px;color:var(--ink-soft);background:var(--bg-soft);padding:18px 20px;}
+  .price-note b{color:var(--ink);}
+
+  .commit-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+  .commit-grid ul{list-style:none;font-size:13.5px;color:var(--ink-soft);}
+  .commit-grid li{padding:9px 0;border-top:1px solid var(--line);}
+  .commit-grid li:first-child{border-top:none;}
+
+  .legal-item{margin-bottom:22px;}
+  .legal-item h3{font-size:15px;}
+  .legal-item p{font-size:13px;color:var(--ink-soft);}
+
+  .cta{background:var(--navy);color:#fff;text-align:center;padding:80px 0;border-bottom:none;}
+  .cta h2{color:#fff;font-size:34px;max-width:640px;margin:0 auto 18px;}
+  .cta p{color:#C7C8E0;max-width:520px;margin:0 auto 32px;font-size:14.5px;}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:16px 38px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;}
+  .cta-sub{margin-top:14px;font-size:11.5px;color:#7A7DB0;}
+  footer{background:var(--navy);color:#7A7DB0;text-align:center;padding:24px 0;font-size:11.5px;}
+  footer b{color:#fff;}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-meta">
+      <div>
+        <div class="logo">AdSmart<span>.</span></div>
+        <div class="biz-dev">Business Development</div>
+      </div>
+      <div class="hero-client">
+        <b>Prosegur Argentina</b>
+        Propuesta Comercial Confidencial<br>Julio 2026
+      </div>
+    </div>
+    <div class="hero-tag">Prosegur Argentina × AdSmart</div>
+    <h1>AI HUNTER<br>PARTNER PROGRAM</h1>
+    <p>Inteligencia de prospectos O&amp;G/Minería en tiempo real. Licitaciones activas, directorio de decisores y pipeline calificado — con tus propias fuentes integradas.</p>
+    <div class="hero-loc">Neuquén · Vaca Muerta / Comahue</div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">La Plataforma</div>
+    <h2>AI Hunter + AdSmart OS</h2>
+    <div class="plat-grid">
+      <div>
+        <div class="plat-eyebrow">AI Hunter</div>
+        <h3>Motor de Prospección</h3>
+        <p>Scraping de licitaciones activas (COMPR.AR, REMSa, Neuquén Compras) y directorio de decisores de compras, HSE y seguridad patrimonial en operadoras y contratistas O&amp;G/Minería, filtrado por provincia, cuenca y cargo.</p>
+      </div>
+      <div>
+        <div class="plat-eyebrow">Directorio · Datiko 28M</div>
+        <h3>28M+ Registros</h3>
+        <p>Decisores de compras, gerencias de HSE y seguridad en empresas activas en Neuquén, Vaca Muerta y cuenca Comahue — integrable con fuentes propias de Prosegur (cartera actual, referencias sectoriales).</p>
+      </div>
+      <div>
+        <div class="plat-eyebrow">Pipeline · AdSmart OS</div>
+        <h3>Workspace Exclusivo</h3>
+        <p>Kanban de oportunidades dedicado a Prosegur, con directorio filtrado O&amp;G/Minería. Cada prospecto registrado antes del cierre es la fuente auditable para el cálculo del success fee.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Precio de Lista — AI Hunter Industry</div>
+    <h2>Dos formas de arrancar</h2>
+    <div class="price-grid">
+      <div class="price-card">
+        <div class="plan-name">Plan Base</div>
+        <div class="price">USD 2.000</div>
+        <div class="price-sub">por mes · contrato mín. 3 meses</div>
+        <ul>
+          <li>15 hs gestión/mes</li>
+          <li>1 viaje presencial/mes</li>
+          <li>Scoring Hunter AI</li>
+          <li>1.200+ decisores verificados</li>
+          <li>Email · LinkedIn · DV360 · WhatsApp</li>
+          <li>Presencia en 1 cuenca</li>
+          <li>Pipeline + reporte semanal</li>
+          <li>Mesa de Trabajo AI: 2 agentes</li>
+        </ul>
+      </div>
+      <div class="price-card reco">
+        <div class="badge">Recomendado</div>
+        <div class="plan-name">Combo — Todas las Cuencas</div>
+        <div class="price">USD 3.800</div>
+        <div class="price-sub">por mes · contrato 6 meses</div>
+        <ul>
+          <li>20 hs gestión/mes</li>
+          <li>Hasta 3 viajes presenciales/mes</li>
+          <li>Todo lo del plan base</li>
+          <li>Neuquén — Vaca Muerta / Comahue</li>
+          <li>Scoring Hunter AI avanzado</li>
+          <li>Mesa de Trabajo AI: 10 agentes C-Suite</li>
+          <li>AdSmart OS dashboard en tiempo real</li>
+          <li>Gestión activa + acomp. en cierre</li>
+        </ul>
+      </div>
+    </div>
+    <div class="price-note"><b>Success fee:</b> 5% sobre margen neto declarado de cada contrato originado en la plataforma, desde el mes 1, con 6 meses de vigencia por venta cerrada. Condiciones de tech fee (período introductorio, descuentos por volumen) a definir en negociación directa con Prosegur.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Compromisos Mutuos</div>
+    <h2>Qué pone cada parte</h2>
+    <div class="commit-grid">
+      <div>
+        <h3>AdSmart Media</h3>
+        <ul>
+          <li>Configurar y mantener AI Hunter con fuentes activas para Neuquén y la cuenca Vaca Muerta / Comahue</li>
+          <li>Incorporar nuevas fuentes de licitaciones según feedback operativo de Prosegur</li>
+          <li>Integrar las fuentes propias de Prosegur al workspace de forma segura</li>
+          <li>Garantizar uptime de plataforma y soporte técnico continuo</li>
+          <li>Confidencialidad absoluta sobre operaciones, datos y pipeline de Prosegur</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Prosegur Argentina</h3>
+        <ul>
+          <li>Registrar oportunidades en plataforma antes de avanzar al cierre</li>
+          <li>Declaración mensual de contratos cerrados vía AI Hunter con margen declarado</li>
+          <li>Pago del tech fee mensual los primeros 5 días hábiles</li>
+          <li>No compartir acceso ni exportar datos de la plataforma a terceros</li>
+          <li>No sublicenciar ni replicar la plataforma o su metodología</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Marco Legal</div>
+    <h2>Condiciones del acuerdo</h2>
+    <div class="legal-item">
+      <h3>Confidencialidad de Datos</h3>
+      <p>El directorio y las fuentes de licitaciones son propiedad de AdSmart. Los datos propios de Prosegur son propiedad de Prosegur. Ninguna parte puede compartir información de la otra con terceros.</p>
+    </div>
+    <div class="legal-item">
+      <h3>Propiedad Intelectual</h3>
+      <p>AI Hunter y su metodología son propiedad de AdSmart Media. Prosegur obtiene una licencia de uso no exclusiva para Neuquén y la cuenca Vaca Muerta / Comahue. No se permite sublicenciar ni replicar.</p>
+    </div>
+    <div class="legal-item">
+      <h3>Declaración Jurada Mensual</h3>
+      <p>Prosegur declara mensualmente los contratos cerrados originados en la plataforma: razón social, monto, margen y número de licitación. Documento auditable para el cálculo del success fee.</p>
+    </div>
+    <div class="legal-item">
+      <h3>Vigencia y Renovación</h3>
+      <p>Acuerdo inicial de 6 meses. Renovación automática salvo aviso de 30 días. Al mes 6 se revisan condiciones de success fee según volumen de operaciones cerradas.</p>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <h2>Listos para arrancar</h2>
+    <p>El workspace Prosegur se configura en 48 hs post-firma para Neuquén y la cuenca Vaca Muerta / Comahue.</p>
+    <a class="btn" href="mailto:gfarrus@adsmartm.com?subject=Prosegur%20-%20Firma%20Acuerdo%20AI%20Hunter">Firmar Acuerdo →</a>
+    <div class="cta-sub">Contrato adjunto (DOCX) · Firma digital vía ZapSign · Válido legalmente en Argentina</div>
+  </div>
+</div>
+
+<footer>
+  Gonzalo Farrus · gfarrus@adsmartm.com · AdSmart Media × Prosegur Argentina · Propuesta Confidencial. Julio 2026
+</footer>
+
+</body>
+</html>
